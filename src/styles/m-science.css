@@ -1,0 +1,7 @@
+/* science module styles - prefix every class with .x-science- */
+.x-science-cap { margin: .5rem .25rem 0; font-size: .85rem; color: var(--muted); line-height: 1.4; }
+.x-science-note { margin: 0; font-size: .82rem; color: var(--muted); line-height: 1.4; }
+.x-science-swatch { height: 44px; border-radius: 10px; border: 1px solid var(--line); }
+.x-science-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.x-science-table { width: 100%; border-collapse: collapse; font-size: .82rem; }
+.x-science-table td, .x-science-table th { padding: .25rem .35rem; border-bottom: 1px solid var(--line); text-align: left; }

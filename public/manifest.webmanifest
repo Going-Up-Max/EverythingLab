@@ -1,0 +1,1 @@
+{ "name": "EverythingLab", "short_name": "EverythingLab", "description": "Curiosity Has No Limits.", "start_url": "./", "display": "standalone", "background_color": "#0a1024", "theme_color": "#0a1024", "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }] }

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <!--@HEAD@-->
+  <meta name="theme-color" content="#0a1024" />
+  <meta name="color-scheme" content="dark light" />
+  <link rel="icon" href="@BASE@favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="@BASE@manifest.webmanifest" />
+  <script>
+    try { var p = JSON.parse(localStorage.getItem('el:theme') || '"system"'); var d = p === 'dark' || (p === 'system' && matchMedia('(prefers-color-scheme: dark)').matches); document.documentElement.dataset.theme = d ? 'dark' : 'light'; } catch (e) {}
+  </script>
+  <!--@ASSETS@-->
+</head>
+<body>
+  <div id="root"><!--@FALLBACK@--></div>
+  <noscript><p style="padding:2rem;color:#fff">EverythingLab needs JavaScript for its interactive experiments.</p></noscript>
+</body>
+</html>
