@@ -2,7 +2,8 @@ import type { ComponentType } from 'react';
 
 export type CategoryId =
   | 'science' | 'whatif' | 'body' | 'space' | 'math' | 'nature'
-  | 'everyday' | 'history' | 'visual' | 'brain' | 'creative';
+  | 'everyday' | 'history' | 'visual' | 'brain' | 'creative'
+  | 'chem' | 'tech' | 'tools';
 
 export type Difficulty = 'easy' | 'medium' | 'advanced';
 

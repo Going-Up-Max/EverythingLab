@@ -1,10 +1,10 @@
-import { Lab, Btn, Segmented, Select, Slider, Stat, StatRow, Note } from '../../components/controls';
+import { Lab, Btn, Segmented, Select, Slider, Stat, StatRow } from '../../components/controls';
 import { useCanvas } from '../../hooks/useCanvas';
 import { useUrlState } from '../../hooks/useUrlState';
 import { useTheme } from '../../hooks/useTheme';
 import { TAU, deg, rad, fmt } from '../../lib/utils';
 import type { ExperienceProps } from '../../lib/types';
-import { Cap, text, refractDir, wavelengthRGB } from './_shared';
+import { Cap, Note, text, refractDir, wavelengthRGB } from './_shared';
 
 const WALLS = { white: [1, 1, 1], red: [1, 0, 0], green: [0, 1, 0], blue: [0, 0, 1], yellow: [1, 1, 0] } as const;
 type Wall = keyof typeof WALLS;

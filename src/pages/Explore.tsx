@@ -72,7 +72,7 @@ export function ExplorePage() {
   return (
     <div className="page">
       <Meta title="Explore" path="/explore" description="Pick a world to explore: science, space, the human body, mathematics, nature, history, puzzles and creative tools." />
-      <PageHead title="Choose your adventure" intro="Eleven worlds of interactive discovery. Or start from a question." crumbs={[['Home', '/'], ['Explore']]} />
+      <PageHead title="Choose your adventure" intro={`${categories.length} worlds of interactive discovery. Or start from a question.`} crumbs={[['Home', '/'], ['Explore']]} />
       <div className="container">
         <div className="grid grid-3">
           {categories.map((c) => (

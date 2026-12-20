@@ -34,6 +34,15 @@ export const categories: Category[] = [
   { id: 'creative', name: 'Creative Playground', short: 'Creative', glyph: '🎨', hue: 300,
     tagline: 'Make something beautiful with maths and code.',
     description: 'Color mixing, symmetry, fractals, pixel art and illusions - with downloads.' },
+  { id: 'chem', name: 'Chemistry Lab', short: 'Chemistry', glyph: '🧪', hue: 100,
+    tagline: 'Atoms, molecules and reactions you can build.',
+    description: 'Periodic table, atoms, bonding, pH, reactions and the states of matter - hands-on and visual.' },
+  { id: 'tech', name: 'Computer Science & Tech Lab', short: 'Tech & Code', glyph: '💻', hue: 265,
+    tagline: 'See how computers think.',
+    description: 'Binary, logic gates, sorting algorithms, cryptography basics and how the internet moves data.' },
+  { id: 'tools', name: 'Workbench', short: 'Workbench', glyph: '🛠️', hue: 20,
+    tagline: 'Open tools for anything you want to try.',
+    description: 'Scientific calculator, graphing, unit converter, code playground, data plotter and a lab notebook - no limits, no accounts.' },
 ];
 
 export const categoryById = Object.fromEntries(categories.map((c) => [c.id, c])) as Record<string, Category>;

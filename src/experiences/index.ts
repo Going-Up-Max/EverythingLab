@@ -10,9 +10,12 @@ import { experiences as history } from './history';
 import { experiences as visual } from './visual';
 import { experiences as brain } from './brain';
 import { experiences as creative } from './creative';
+import { experiences as chem } from './chem';
+import { experiences as tech } from './tech';
+import { experiences as tools } from './tools';
 
 /** Every experience in the site. Order = display order inside categories. */
 export const allExperiences: ExperienceMeta[] = [
   ...science, ...whatif, ...body, ...space, ...math, ...nature,
-  ...everyday, ...history, ...visual, ...brain, ...creative,
+  ...everyday, ...history, ...visual, ...brain, ...creative, ...chem, ...tech, ...tools,
 ];
