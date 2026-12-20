@@ -24,3 +24,9 @@ Build options (environment variables): `SITE_URL` (canonical origin, default `ht
 | Puzzle bank | 170 puzzles |
 
 **Still to build:** What-If Lab, Human Body, Space, Math, Nature, Everyday Science, History, Visual Knowledge, Brain Playground experiences, Creative Playground, Chemistry, Tech & Code, and the rest of the Workbench. See `docs/EXPERIENCE_GUIDE.md` for the authoring contract and `scripts/validate.mjs` / `scripts/smoke.mjs` for checks.
+
+## Deploy (free)
+
+**GitHub Pages (automatic):** repo *Settings -> Pages -> Source: GitHub Actions*. Every push to `main` then builds and publishes to `https://going-up-max.github.io/everythinglab/` (see `.github/workflows/deploy.yml`).
+
+**Netlify / Cloudflare Pages / Vercel:** import the repo, build command `npm run build`, output directory `dist`, and set env `SITE_URL` to your domain (leave `BASE` unset for a root domain).
